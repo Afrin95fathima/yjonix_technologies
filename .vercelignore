@@ -1,0 +1,8 @@
+# Vercel ignore file
+*.jpg
+*.png
+*.jpeg
+*.gif
+!logo.svg
+.vercel/
+DEPLOYMENT_GUIDE.md

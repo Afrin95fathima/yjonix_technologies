@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <style>
+      .yj-black { fill: #1a1a1a; }
+      .yj-orange { fill: #ff6b35; }
+    </style>
+  </defs>
+  
+  <!-- Background (optional, for visibility) -->
+  <rect width="600" height="400" fill="transparent"/>
+  
+  <!-- Y Letter - Bold and Clear -->
+  <path class="yj-black" d="M 50 50 L 90 50 L 140 150 L 190 50 L 230 50 L 160 180 L 160 300 L 120 300 L 120 180 Z" stroke="#000" stroke-width="2"/>
+  
+  <!-- J Letter - Bold and Clear -->
+  <path class="yj-black" d="M 240 50 L 380 50 L 380 240 Q 380 280 350 300 Q 320 320 280 320 Q 240 320 210 300 Q 180 280 180 240 L 220 240 Q 220 260 235 272 Q 250 284 280 284 Q 310 284 325 272 Q 340 260 340 240 L 340 90 L 280 90 L 280 50 Z" stroke="#000" stroke-width="2"/>
+  
+  <!-- Large Orange Swoosh (Front) - More Prominent -->
+  <path class="yj-orange" d="M 400 80 Q 480 40 560 80 Q 540 140 480 190 Q 420 240 360 260 L 350 240 Q 390 200 420 160 Q 450 120 400 80 Z" stroke="#ff6b35" stroke-width="3"/>
+  
+  <!-- Black Swoosh (Back) - Dynamic -->
+  <path class="yj-black" d="M 420 240 Q 500 280 560 350 Q 540 370 480 380 Q 420 360 380 320 L 390 300 Q 420 320 450 300 Q 480 280 420 240 Z" stroke="#000" stroke-width="3"/>
+  
+  <!-- Additional Orange accent -->
+  <path class="yj-orange" d="M 360 100 Q 400 120 440 160" stroke="#ff6b35" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>
